@@ -1,0 +1,18 @@
+{
+  "name": "algoraider",
+  "displayName": "Algoraider",
+  "version": "1.0.0",
+  "description": "Institutional 31-strike Dealer GEX, option chain flow, multi-leg payoff & what-if stress simulator, multi-market stock scanner, and 2-step guarded paper/live execution across India (NSE/BSE/MCX), US & Crypto.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "AlgoTheta / Algoraider",
+    "url": "https://algoraider.online"
+  },
+  "homepage": "https://algoraider.online/mcp-docs",
+  "repository": "https://github.com/algotheta-tech/algoraider-antigravity-plugin",
+  "suggestedPrompts": [
+    "Show me the 31-strike Institutional Dealer GEX, Zero-Gamma Flip, Put Wall, and Call Wall for NIFTY",
+    "Simulate a 1-lot NIFTY Short Strangle payoff and run a -2% spot +4% IV what-if stress test",
+    "Scan Indian F&O and Small/Mid-Cap stocks and preview a 2-step paper strategy"
+  ]
+}
